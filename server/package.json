@@ -1,0 +1,25 @@
+{
+  "name": "securevault-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SecureVault zero-knowledge file sharing API (Express + MongoDB + S3/local)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/unit.test.js",
+    "test:e2e": "node --test test/e2e.test.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1187.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.3"
+  }
+}
